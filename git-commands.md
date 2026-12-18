@@ -1,5 +1,4 @@
-# Git & GitHub Commands Cheat Sheet
-
+# Git & GitHub Commands Cheat Sheet - 1
 Commands to run in **Git Bash** (or any terminal). Based on the W3Schools Git tutorial structure: https://www.w3schools.com/git/
 
 Lines starting with `#` are comments. Replace `<placeholders>` with your own values.
